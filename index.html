@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Max Rison · Operations, signal and software</title>
+<meta name="description" content="Max Rison: Signal Officer in the California Army National Guard and operations lead. Builder of ATLAS, Brain and a local Qwen setup.">
+<meta name="theme-color" content="#050607">
+<meta property="og:title" content="Max Rison">
+<meta property="og:description" content="ATLAS, Brain, local AI and operations work.">
+<meta property="og:type" content="website">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js')</script>
+  <script type="module" crossorigin src="./assets/index-Co30isnP.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-yZTdhDW1.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="loader" role="status"><p>Loading</p><div class="pill"><i></i></div></div>
+
+<header class="bar">
+  <a class="name" href="#top">Max Rison</a>
+  <nav aria-label="Quick links">
+    <a class="talk" href="#contact"><i aria-hidden="true"></i>Contact</a>
+    <button id="menu-open" type="button" aria-haspopup="dialog">Menu</button>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="chapter" data-scene="terrain" id="top">
+    <section class="step hero" data-len="210" aria-labelledby="h-name"><div class="pin">
+      <h1 id="h-name">Max<br>Rison</h1>
+      <div class="blurb">
+        <p>Army officer and operations lead, UC Irvine class of 2026.</p>
+        <p>I build tools meant to work without a network: navigation, a map of my own notes, and an AI model that stays on my PC.</p>
+        <p class="note" id="standin">The bust is a stand-in sculpture, not a portrait.</p>
+      </div>
+      <p class="cue" aria-hidden="true">Scroll</p>
+    </div></section>
+
+    <section class="step" id="atlas" data-len="190" aria-labelledby="h-atlas"><div class="pin"><div class="text">
+      <h2 id="h-atlas">ATLAS</h2>
+      <p class="lead">Find the way back without a signal.</p>
+      <p>A wilderness navigation and safety app I'm building for iPhone, Android and Windows. Maps, trails, breadcrumbs and group messages live on the device, so it is designed to work with no cell service, no internet and no laptop nearby.</p>
+      <button class="open" type="button" data-open="atlas">See the screens</button>
+    </div></div></section>
+
+    <section class="step" data-len="230" aria-labelledby="h-now"><div class="pin"><div class="text">
+      <h3 id="h-now">What it does today</h3>
+      <ul>
+        <li>Offline aerial, hybrid and topo maps with an MGRS grid</li>
+        <li>Trail routing, waypoints, breadcrumbs and a route back</li>
+        <li>Encrypted text, voice notes, push-to-talk and two-way calls</li>
+        <li>Opt-in teammate locations that expire after 60 seconds</li>
+      </ul>
+      <p class="proof">Version 17.35 passed all 64 iPhone simulator tests and 20 native ARM64 checks. That is software testing only. Radio range, background tracking and offline phone audio still need field trials.</p>
+    </div></div></section>
+
+    <section class="step" data-len="210" aria-labelledby="h-next"><div class="pin"><div class="text">
+      <h3 id="h-next">What it will be</h3>
+      <ul>
+        <li>Phone-to-phone links proven outdoors with every network off</li>
+        <li>Long-range radio, added only where those trials show a gap</li>
+        <li>Navigation on a Garmin fēnix 7 Pro</li>
+        <li>A self-contained handheld, starting from early firmware and keyboard circuit board work</li>
+      </ul>
+      <p class="note">The mountain is invented. People and positions on ATLAS screens are simulated.</p>
+    </div></div></section>
+  </div>
+
+  <div class="chapter" data-scene="work" id="work">
+    <section class="step works" data-len="460" aria-labelledby="h-work"><div class="pin"><div class="text">
+      <h2 id="h-work">Selected work</h2>
+      <ol id="work-list"></ol>
+    </div></div></section>
+  </div>
+
+  <div class="chapter" data-scene="brain" id="brain">
+    <section class="step" data-len="200" aria-labelledby="h-brain"><div class="pin"><div class="text">
+      <h2 id="h-brain">Brain</h2>
+      <p class="lead">A map of what I know, kept on my own machines.</p>
+      <p>Brain turns a folder of plain Markdown notes into a 3D map I can search, trace and edit. It syncs privately between two PCs. There is no public server.</p>
+      <button class="open" type="button" data-open="brain">See the layouts</button>
+    </div></div></section>
+    <section class="step" data-len="200" aria-labelledby="h-views"><div class="pin"><div class="text">
+      <h3 id="h-views">Seven views, one set of notes</h3>
+      <p>Anatomy, clusters, wheel, neurons, grid, folders and timeline. New AI chats are filed locally every 12 seconds, and that step never calls an AI model.</p>
+      <p class="proof">All 48 checks passed on both PCs on 19 December 2026. Dragging the map went from about 28 to 144 redraws a second.</p>
+    </div></div></section>
+    <section class="step" data-len="200" aria-labelledby="h-queue"><div class="pin"><div class="text">
+      <h3 id="h-queue">One queue for five AI models</h3>
+      <p>Codex, Claude, Gemini, Grok and Qwen take jobs from the same list. I see a preview of each job first, and it runs only after I approve that exact version.</p>
+    </div></div></section>
+  </div>
+
+  <div class="chapter" data-scene="qwen" id="qwen">
+    <section class="step" data-len="200" aria-labelledby="h-qwen"><div class="pin"><div class="text">
+      <h2 id="h-qwen">Local Qwen</h2>
+      <p class="lead">An AI model that never goes online.</p>
+      <p>Qwen 3.5 runs on my own PC, on the processor, with no server and no internet connection. It starts, does one job and exits.</p>
+      <button class="open" type="button" data-open="qwen">See how a job runs</button>
+    </div></div></section>
+    <section class="step" data-len="230" aria-labelledby="h-jobs"><div class="pin"><div class="text">
+      <h3 id="h-jobs">Small models, narrow jobs</h3>
+      <dl class="pair">
+        <div><dt>2B</dt><dd>1.22 GiB on disk. Reviews only.</dd></div>
+        <div><dt>9B</dt><dd>5.38 GiB on disk. Analysis and tightly scoped patches.</dd></div>
+      </dl>
+      <p>Answers have to fit a fixed format. A job won't start unless enough memory is free: 4 GiB for the small model, 10 GiB for the large one. Approved work runs overnight at 01:30.</p>
+    </div></div></section>
+  </div>
+
+  <div class="chapter" data-scene="drone" id="drone">
+    <section class="step" data-len="200" aria-labelledby="h-drone"><div class="pin"><div class="text">
+      <p class="tag">Design stage</p>
+      <h2 id="h-drone">Drone</h2>
+      <p class="lead">Turn a cheap flight video into a 3D record.</p>
+      <p>The plan is to fly a drone that costs under $100 by hand, split the video into frames, and rebuild the site as a model you can rotate, with events pinned to the flight timeline.</p>
+      <button class="open" type="button" data-open="drone">See the test plan</button>
+    </div></div></section>
+    <section class="step" data-len="200" aria-labelledby="h-pass"><div class="pin"><div class="text">
+      <h3 id="h-pass">What has to be true</h3>
+      <dl class="pair">
+        <div><dt>80%</dt><dd>or more of the frames line up in a single model</dd></div>
+        <div><dt>10%</dt><dd>or less error against a length measured by tape</dd></div>
+      </dl>
+      <p class="proof">These are targets, not results. An iPhone video comes first as the baseline. Nothing has been bought, flown or measured, and the point cloud here is simulated.</p>
+    </div></div></section>
+  </div>
+
+  <div class="chapter" data-scene="shaft" id="record">
+    <section class="step" data-len="220" aria-labelledby="h-record"><div class="pin"><div class="text wide">
+      <h2 id="h-record">Record</h2>
+      <ul class="roles">
+        <li><h3>Signal Officer, 2LT</h3><p class="when">California Army National Guard, commissioned December 2026</p><p>Newly commissioned. Details on request.</p></li>
+        <li><h3>Senior Operations Officer</h3><p class="when">UC Irvine Army ROTC, 2025 to 2026</p><p>Every training event for a 150-person battalion ran on time, across 6 to 12 teams. Accountable for more than $100,000 of equipment.</p></li>
+        <li><h3>Ranger Challenge Captain</h3><p class="when">UC Irvine Army ROTC</p><p>An 11-person team, a 24-week plan and 60+ training events. Placement improved 35%.</p></li>
+      </ul>
+    </div></div></section>
+    <section class="step" data-len="200" aria-labelledby="h-ops"><div class="pin"><div class="text wide">
+      <h3 class="big" id="h-ops">Operations and coaching</h3>
+      <ul class="roles">
+        <li><h3>Operations Lead</h3><p class="when">Triunfo Brazilian Jiu-Jitsu &amp; MMA, 2025 to 2026</p><p>Supplier emails now update inventory through an AI-assisted workflow, which saves more than 5 hours a week. Set up NFC check-in and payments.</p></li>
+        <li><h3>Head Coach</h3><p class="when">UC Irvine Boxing, 2025 to present</p><p>13 boxers. Two national championships and five silver medals against 300+ competitors from 30+ schools.</p></li>
+        <li><h3>Education</h3><p class="when">UC Irvine, December 2026</p><p>B.S. Biological Sciences, specialization in Military Sciences. Dean's List. CAPM certified.</p></li>
+      </ul>
+    </div></div></section>
+    <section class="step" data-len="260" aria-labelledby="h-skills"><div class="pin"><div class="text wide">
+      <h3 class="big" id="h-skills">Skills</h3>
+      <dl class="skills">
+        <div><dt>Plan</dt><dd>Project management, integrated scheduling, resource planning, risk, stakeholders</dd></div>
+        <div><dt>Run</dt><dd>Logistics, inventory, ERP, process improvement, leading mixed teams</dd></div>
+        <div><dt>Tools</dt><dd>Microsoft Project, Excel, Jira, Trello, Google Workspace, tactical networking</dd></div>
+        <div><dt>AI workflows I built</dt><dd>Supplier email to inventory. A five-model job queue with approvals. A prompt coach. A résumé tailor that lists every claim it adds.</dd></div>
+      </dl>
+    </div></div></section>
+  </div>
+
+  <div class="chapter" data-scene="red" id="contact">
+    <section class="step finale" data-len="150" aria-labelledby="h-talk"><div class="pin">
+      <h2 id="h-talk">Let's talk about your next program</h2>
+      <p>I'm looking for project and operations roles in defense and aerospace.</p>
+      <p class="links"><a href="https://www.linkedin.com/in/maxwellrison/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://github.com/Maxrison" rel="me noopener" target="_blank">GitHub</a><a href="#top">Back to top</a></p>
+      <footer><span>© 2026 Max Rison. All rights reserved.</span><span>Set in B612, drawn for Airbus cockpits, and Bitcount.</span></footer>
+    </div></section>
+  </div>
+</main>
+
+<dialog id="menu" aria-label="Menu"><form method="dialog"><button class="close">Close</button></form>
+  <nav aria-label="Sections"><a href="#top">Start</a><a href="#atlas">ATLAS</a><a href="#work">Selected work</a><a href="#brain">Brain</a><a href="#qwen">Local Qwen</a><a href="#drone">Drone</a><a href="#record">Record</a><a href="#contact">Contact</a></nav>
+  <p class="foot"><button id="motion" type="button" aria-pressed="false">Reduce motion</button><a href="https://www.linkedin.com/in/maxwellrison/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://github.com/Maxrison" rel="me noopener" target="_blank">GitHub</a></p>
+</dialog>
+
+<dialog id="room" aria-labelledby="room-title">
+  <button class="close" id="room-close" type="button">Close</button>
+  <div class="stage" id="room-stage"><img id="room-img" alt=""></div>
+  <div class="card">
+    <div><p class="tag" id="room-status"></p><h2 id="room-title"></h2><p id="room-text"></p></div>
+    <div class="side"><p id="room-cap" aria-live="polite"></p><div class="thumbs" id="room-thumbs" role="group" aria-label="Screens"></div>
+    <p class="nav"><button id="room-prev" type="button">Previous</button><button id="room-next" type="button">Next</button><a id="room-repo" target="_blank" rel="noopener" hidden>GitHub write-up</a></p></div>
+  </div>
+</dialog>
+</body>
+</html>
